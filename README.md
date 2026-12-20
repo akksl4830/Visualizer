@@ -40,11 +40,11 @@
 ### 📸 Скриншоты
 
 <div align="center">
-  <img src="1.png" alt="1" width="160" />
-  <img src="2.png" alt="2" width="160" />
-  <img src="3.png" alt="3" width="160" />
-  <img src="4.png" alt="4" width="160" />
-  <img src="5.png" alt="5" width="160" />
+<img width="710" height="562" alt="4 png" src="https://github.com/user-attachments/assets/08b86f2f-fbc1-4eb7-ab8d-f8ef39d15316" />
+<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/268c5ecf-1ff8-4c6c-a040-f519b9b03459" />
+<img width="755" height="559" alt="3 png" src="https://github.com/user-attachments/assets/dde3b63d-4893-4493-8aa6-f0c54528b0fa" />
+<img width="757" height="607" alt="2 png" src="https://github.com/user-attachments/assets/3af6bd9b-723a-44e7-b6e0-34d6e812ef60" />
+<img width="474" height="323" alt="1 png" src="https://github.com/user-attachments/assets/a52d4069-977f-467d-83e1-bd88086ccf65" />
 </div>
 
 ---
