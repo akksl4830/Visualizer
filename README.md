@@ -4,19 +4,33 @@
   <p><b>Прозрачный аудио-визуализатор для рабочего стола Windows</b></p>
 
   <p>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Download Setup" />
+    <a href="/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe">
+      <b>📥 Скачать Visualizer_Setup.exe (v1.0)</b>
     </a>
-    <img src="https://shields.io" alt="Windows" />
-    <img src="https://shields.io" alt="OpenGL" />
   </p>
-
-  <img src="preview.png" alt="Preview" width="720" />
 </div>
 
 ---
 
-### Основные функции
+### 📸 Скриншоты
+<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/68f7be7a-d514-4c12-a6c5-79d122f0d1e4" />
+
+
+<div align="center">
+  <!-- Главный крупный скриншот -->
+  <img src="1.png" alt="Главный вид" width="760" />
+  <br/><br/>
+  <!-- 4 скриншота сеткой 2x2 -->
+  <img src="2.png" alt="Скриншот 2" width="375" />
+  <img src="3.png" alt="Скриншот 3" width="375" />
+  <br/>
+  <img src="4.png" alt="Скриншот 4" width="375" />
+  <img src="5.png" alt="Скриншот 5" width="375" />
+</div>
+
+---
+
+### ✨ Основные функции
 
 * **Системный звук:** визуализатор реагирует на музыку, игры и видео прямо из аудиовыхода Windows.
 * **Две формы:** объёмная сфера из частиц и плавная медуза.
@@ -26,18 +40,18 @@
 
 ---
 
-### Быстрая установка
+### 🚀 Быстрая установка
 
-1. Скачайте **[Visualizer_Setup.exe](https://github.com)** напрямую или через раздел **[Releases](https://github.com)**.
-2. Запустите файл и при необходимости выберите ярлык на рабочем столе и автозапуск.
-3. Установка Python или дополнительных пакетов не требуется.
+1. Нажмите на ссылку **[Скачать Visualizer_Setup.exe](/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe)** или перейдите в раздел **[Releases](/akksl4830/Visualizer/releases)**.
+2. Запустите установщик и выберите ярлык на рабочем столе и автозапуск при старте Windows.
+3. Установка Python или дополнительных библиотек не требуется.
 
 ---
 
-### Запуск из исходников
+### 🛠 Запуск из исходников
 
 ```bash
-git clone https://github.com
+git clone ВСТАВЬ_ССЫЛКУ_ИЗ_КНОПКИ_CODE
 cd Visualizer
 pip install moderngl pygame numpy soundcard pywin32 pystray pillow
 python main.py
@@ -45,7 +59,7 @@ python main.py
 
 ---
 
-### Управление
+### 🎮 Управление
 
 * **ЛКМ:** перемещение по экрану или изменение размера за границы.
 * **ПКМ по виджету или иконке в трее:** быстрое меню (закрепление, скрытие панели, смена формы, поверх окон, фон, выход).
