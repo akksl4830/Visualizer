@@ -13,7 +13,12 @@
 ---
 
 ### 📸 Скриншоты
-<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/68f7be7a-d514-4c12-a6c5-79d122f0d1e4" />
+<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/fbd59ea5-3911-4e90-86ec-25a75b50e98e" />
+<img width="710" height="562" alt="4 png" src="https://github.com/user-attachments/assets/0238f610-c392-41cb-b0dd-83eaa001418b" />
+<img width="755" height="559" alt="3 png" src="https://github.com/user-attachments/assets/13441cf0-48a7-41c9-afe2-8d12baa308a7" />
+<img width="757" height="607" alt="2 png" src="https://github.com/user-attachments/assets/37e45de1-6042-4cb8-ab19-7420520a0867" />
+<img width="474" height="323" alt="1 png" src="https://github.com/user-attachments/assets/46066dfb-e650-4ff4-9f22-3d742d27e759" />
+
 
 
 <div align="center">
