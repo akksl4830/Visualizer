@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="icon.png" alt="Visualizer Logo" width="110" />
   <h1>Visualizer</h1>
