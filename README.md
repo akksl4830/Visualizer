@@ -1,5 +1,6 @@
 <h1>
-  <img src="assets/logo.png" alt="Logo" width="40" align="center" />
+  <img src="assets/logo.png" alt="<img width="1344" height="756" alt="image_d88829df" src="https://github.com/user-attachments/assets/afeebcbb-1890-4b99-9e32-58be3a487a48" />
+" width="40" align="center" />
   Visualizer
 </h1>
 
