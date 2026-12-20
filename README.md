@@ -1,8 +1,5 @@
-<h1>
-  <img src="assets/logo.png" alt="<img width="1344" height="756" alt="image_d88829df" src="https://github.com/user-attachments/assets/afeebcbb-1890-4b99-9e32-58be3a487a48" />
-" width="40" align="center" />
-  Visualizer
-</h1>
+<img width="1344" height="756" alt="image_d88829df" src="https://github.com/user-attachments/assets/97dff3e2-ba63-4ac2-9418-0c209369d562" />
+
 
   <p><b>Виджет визуализации звука поверх рабочего стола Windows</b></p>
 
