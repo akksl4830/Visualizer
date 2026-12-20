@@ -88,7 +88,7 @@
 ### 🛠 Запуск из исходников
 
 ```bash
-git clone ВСТАВЬ_ССЫЛКУ_ИЗ_КНОПКИ_CODE
+git clone (https://github.com/akksl4830/Visualizer.git)
 cd Visualizer
 pip install moderngl pygame numpy soundcard pywin32 pystray pillow
 python main.py
