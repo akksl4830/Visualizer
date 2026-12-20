@@ -1,7 +1,4 @@
 
-<div align="center">
-  <img src="icon.png" alt="Visualizer Logo" width="110" />
-  <h1>Visualizer</h1>
   <p><b>Виджет визуализации звука поверх рабочего стола Windows</b></p>
 
   <h3>
