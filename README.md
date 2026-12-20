@@ -79,7 +79,7 @@
 
 ### 🚀 Быстрая установка
 
-1. Нажмите на ссылку **[Скачать Visualizer_Setup.exe](/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe)** или перейдите в раздел **[Releases](/akksl4830/Visualizer/releases)**.
+1. Нажмите на ссылку **[Скачать Visualizer_Setup.exe](github.com/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe)** или перейдите в раздел **[Releases](/akksl4830/Visualizer/releases)**.
 2. Запустите установщик и выберите ярлык на рабочем столе и автозапуск при старте Windows.
 3. Установка Python или дополнительных библиотек не требуется.
 
