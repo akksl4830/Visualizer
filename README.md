@@ -39,7 +39,12 @@
 
 ### 📸 Скриншоты
 
-*(Вставьте сюда ваш прежний блок `<div align="center"> ... </div>` с тегами `<img>` ваших 5 скриншотов без изменений)*
+<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/188c399e-d95c-4bfb-8ac7-52f799d8700e" />
+<img width="710" height="562" alt="4 png" src="https://github.com/user-attachments/assets/45206ddd-99dc-4c7e-889e-c5310ba84190" />
+<img width="755" height="559" alt="3 png" src="https://github.com/user-attachments/assets/8923f433-1f44-4913-a660-37e2adbaf605" />
+<img width="757" height="607" alt="2 png" src="https://github.com/user-attachments/assets/fecca227-31c7-40e3-9af2-59dc3f851655" />
+<img width="474" height="323" alt="1 png" src="https://github.com/user-attachments/assets/9eabb485-39d4-4ee7-8924-44095edc8438" />
+
 
 ---
 
