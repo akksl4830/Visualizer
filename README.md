@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="icon.png" alt="Logo" width="96" />
+  <img src="icon.png" alt="Logo" width="110" />
   <h1>Visualizer</h1>
-  <p>Прозрачный аудио-визуализатор для рабочего стола Windows</p>
+  <p><b>Прозрачный аудио-визуализатор для рабочего стола Windows</b></p>
 
   <h3>
-    <github.com/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe>
+    <a href="https://github.com">
       📥 Скачать Visualizer_Setup.exe (v1.0)
     </a>
   </h3>
@@ -14,64 +14,9 @@
 
 ### ✨ Основные функции
 
-* **Системный звук:** реагирует на музыку, игры и видео прямо из аудиовыхода Windows.
-* **Две формы:** объёмная сфера из частиц и плавная медуза.
-* **Настройка цвета:** 7 пресетов, динамический RGB-перелив, палитра Windows и выбор цвета круглой подложки.
-* **Гибкий виджет:** перетаскивание за любую область и плавный масштаб от 64 до 900 пикселей.
-* **Трей и закрепление:** в закреплённом режиме окно пропускает клики мыши, а управление остаётся в системном трее.
-
----
-
-### 🚀 Установка
-
-1. Скачайте **[Visualizer_Setup.exe](/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe)** по ссылке выше.
-2. Запустите установщик и при необходимости отметьте ярлык на рабочем столе и автозапуск.
-3. Установка Python или дополнительных пакетов не требуется.
-
----
-
-### 🎮 Управление
-
-* **ЛКМ:** перемещение по экрану или изменение размера за границы.
-* **ПКМ по виджету или иконке в трее:** быстрое меню (закрепление, скрытие панели, смена формы, поверх окон, фон, выход).
-
----
-
-### 📸 Скриншоты
-
-<div align="center">
-<img width="710" height="562" alt="4 png" src="https://github.com/user-attachments/assets/08b86f2f-fbc1-4eb7-ab8d-f8ef39d15316" />
-<img width="695" height="646" alt="5 png" src="https://github.com/user-attachments/assets/268c5ecf-1ff8-4c6c-a040-f519b9b03459" />
-<img width="755" height="559" alt="3 png" src="https://github.com/user-attachments/assets/dde3b63d-4893-4493-8aa6-f0c54528b0fa" />
-<img width="757" height="607" alt="2 png" src="https://github.com/user-attachments/assets/3af6bd9b-723a-44e7-b6e0-34d6e812ef60" />
-<img width="474" height="323" alt="1 png" src="https://github.com/user-attachments/assets/a52d4069-977f-467d-83e1-bd88086ccf65" />
-</div>
-
----
-
-### 🔗 Ссылки
-
-* [Все релизы и версии](/akksl4830/Visualizer/releases)
-* [Исходный код репозитория](/akksl4830/Visualizer)
-<div align="center">
-  <img src="icon.png" alt="Logo" width="110" />
-  <h1>Visualizer</h1>
-  <p><b>Прозрачный аудио-визуализатор для рабочего стола Windows</b></p>
-
-  <p>
-    <a href="/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe">
-      <b>📥 Скачать Visualizer_Setup.exe (v1.0)</b>
-    </a>
-  </p>
-</div>
-
----
-
-### ✨ Основные функции
-
 * **Системный звук:** визуализатор реагирует на музыку, игры и видео прямо из аудиовыхода Windows.
 * **Две формы:** объёмная сфера из частиц и плавная медуза.
-* **Настройка цвета:** готовые пресеты, динамический перелив, палитра Windows и выбор цвета круглой подложки.
+* **Настройка цвета:** 7 готовых пресетов, динамический RGB-перелив, палитра Windows и выбор цвета круглой подложки.
 * **Гибкий виджет:** перетаскивание за любую область и плавный масштаб от 64 до 900 пикселей.
 * **Трей и закрепление:** в закреплённом режиме окно пропускает клики мыши, а управление остаётся в системном трее.
 
@@ -79,15 +24,32 @@
 
 ### 🚀 Быстрая установка
 
-1. Нажмите на ссылку **[Скачать Visualizer_Setup.exe](github.com/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe)** или перейдите в раздел **[Releases](/akksl4830/Visualizer/releases)**.
-2. Запустите установщик и выберите ярлык на рабочем столе и автозапуск при старте Windows.
-3. Установка Python или дополнительных библиотек не требуется.
-
----
+1. Нажмите на ссылку **[Скачать Visualizer_Setup.exe](https://github.com)** или перейдите в раздел **[Releases](https://github.com)**.
+2. Запустите установщик и при необходимости отметьте создание ярлыка на рабочем столе и автозапуск.
+3. Установка Python или дополнительных библиотек не требуется — всё уже вшито в сборку.
 
 ---
 
 ### 🎮 Управление
 
-* **ЛКМ:** перемещение по экрану или изменение размера за границы.
+* **ЛКМ:** перемещение виджета по экрану или изменение размера за границы.
 * **ПКМ по виджету или иконке в трее:** быстрое меню (закрепление, скрытие панели, смена формы, поверх окон, фон, выход).
+
+---
+
+### 📸 Скриншоты
+
+<div align="center">
+  <img width="710" alt="Сфера" src="https://github.com/user-attachments/assets/08b86f2f-fbc1-4eb7-ab8d-f8ef39d15316" />
+  <img width="695" alt="Настройки цвета" src="https://github.com/user-attachments/assets/268c5ecf-1ff8-4c6c-a040-f519b9b03459" />
+  <img width="755" alt="Режим Медуза" src="https://github.com/user-attachments/assets/dde3b63d-4893-4493-8aa6-f0c54528b0fa" />
+  <img width="757" alt="Режим Шар" src="https://github.com/user-attachments/assets/3af6bd9b-723a-44e7-b6e0-34d6e812ef60" />
+  <img width="474" alt="Меню в трее" src="https://github.com/user-attachments/assets/a52d4069-977f-467d-83e1-bd88086ccf65" />
+</div>
+
+---
+
+### 🔗 Ссылки
+
+* [Все релизы и версии](https://github.com)
+* [Исходный код репозитория](https://github.com)
