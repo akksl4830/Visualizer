@@ -4,7 +4,7 @@
   <p>Прозрачный аудио-визуализатор для рабочего стола Windows</p>
 
   <h3>
-    <a href="/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe">
+    <github.com/akksl4830/Visualizer/releases/download/v1.0/Visualizer_Setup.exe>
       📥 Скачать Visualizer_Setup.exe (v1.0)
     </a>
   </h3>
@@ -84,15 +84,6 @@
 3. Установка Python или дополнительных библиотек не требуется.
 
 ---
-
-### 🛠 Запуск из исходников
-
-```bash
-git clone https://github.com/akksl4830/Visualizer.git
-cd Visualizer
-pip install moderngl pygame numpy soundcard pywin32 pystray pillow
-python main.py
-```
 
 ---
 
