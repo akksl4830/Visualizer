@@ -1,3 +1,7 @@
+<h1>
+  <img src="assets/logo.png" alt="Logo" width="40" align="center" />
+  Visualizer
+</h1>
 
   <p><b>Виджет визуализации звука поверх рабочего стола Windows</b></p>
 
